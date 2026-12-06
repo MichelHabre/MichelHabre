@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey, I'm Michel 👋
 
-<!--
-**MichelHabre/MichelHabre** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science student at Concordia University in Montréal  
+💻 Building useful web apps and AI-powered learning tools
 
-Here are some ideas to get you started:
+[LinkedIn](https://www.linkedin.com/in/michel-habre-71bb3a327/) ·
+[Portfolio](YOUR_PORTFOLIO_LINK)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+### Course-Cracker AI
+Turns university notes into interactive practice quizzes with AI-generated explanations.
+
+- [Try it live](https://course-cracker-ai--michhabre.replit.app/)
+- [View the project](https://github.com/MichelHabre/coursecrackerai)
+
+## What I'm exploring
+
+- AI-powered applications
+- Web development
