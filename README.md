@@ -4,7 +4,7 @@
 💻 Building useful web apps and AI-powered learning tools
 
 
-Visit my portfolio: 
+Visit my portfolio: https://michelhabre.dev/ 
 
 ### Other socials & links
 
